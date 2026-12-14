@@ -19,6 +19,9 @@ title: Osint cheat sheet
 
 - [💻 - Sherlock](https://github.com/sherlock-project/sherlock/)
 - [🌐 - Whatsmyname](https://whatsmyname.app/)
+- [🌐💲 - UserSearch | Pseudos, emails et téléphones](https://usersearch.com/)
+  - Sources publiques et données premium réunies dans une plateforme.
+  - Certains pseudos sans compte ; accès complet avec compte, données premium payantes.
 - [🌐 - Blackbird (EN MAINTENANCE ACTUELLEMENT)](https://blackbird-osint.herokuapp.com/)
 
 ### Recherche par email
